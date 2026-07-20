@@ -1,6 +1,6 @@
 ---
 title: Library
-author: Sodiq Raji (rajis2@umanitoba.ca) 7969479
+author: Sodiq Raji (rajis2@umanitoba.ca)
 date: Fall 2025
 ---
 # Overview
