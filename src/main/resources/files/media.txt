@@ -1,0 +1,33 @@
+Curious Creatures, BOOK, 1, CHILDREN_BOOKS,1,0
+Adventures in Alphabet Town, BOOK, 3, CHILDREN_BOOKS,2,0
+The Magical Treehouse, BOOK, 8, CHILDREN_BOOKS,3,0
+Quantum Realities, BOOK, 7, SCIENCE_BOOKS,4,0
+The Particle Puzzle, BOOK, 6, SCIENCE_BOOKS,5,0
+Exploring the Cosmos, BOOK, 9, SCIENCE_BOOKS,7,0
+Echoes of Empire, BOOK, 5, HISTORY_BOOKS,8,0
+Chronicles of Civilization, BOOK, 4, HISTORY_BOOKS,9,0
+Revolutions and Reform, BOOK, 6, HISTORY_BOOKS,10,0
+Whispers in the Wind, CD, 4, AUDIOBOOK,5,6
+Tales from the Attic, CD, 5, AUDIOBOOK,7,6
+Voices of the Forest, CD, 3, AUDIOBOOK,9,6
+Bedtime Classics, CASSETTE_TAPE, 2, AUDIOBOOK,10,6
+Legends Retold, CASSETTE_TAPE, 3, AUDIOBOOK,8,6
+Journey Through Time, CASSETTE_TAPE, 4, AUDIOBOOK,10,8
+Language Lab French, CD, 6, LANGUAGE,1,9
+Speak Japanese Today, CD, 5, LANGUAGE,3,9
+Spanish for Travelers, CD, 7, LANGUAGE,4,9
+German in 30 Days, CASSETTE_TAPE, 4, LANGUAGE,5,9
+Everyday Italian, CASSETTE_TAPE, 3, LANGUAGE,7,9
+Mandarin Made Easy, CASSETTE_TAPE, 5, LANGUAGE,8,9
+Mindful Minutes, CD, 4, PODCAST,9,9
+Tech Talk Weekly, CD, 6, PODCAST,10,9
+History Bites, CD, 5, PODCAST,2,9
+Voices of Change, CASSETTE_TAPE, 3, PODCAST,2,11
+Culture Cast, CASSETTE_TAPE, 2, PODCAST,3,11
+The Curiosity Show, CASSETTE_TAPE, 4, PODCAST,4,11
+Science Lab Audio Guide, CD, 6, EDUCATIONAL,5,11
+Math Mastery Series, CD, 5, EDUCATIONAL,7,11
+World Cultures Explained, CD, 4, EDUCATIONAL,8,11
+Learning with Legends, CASSETTE_TAPE, 3, EDUCATIONAL,9,11
+Everyday Science Facts, CASSETTE_TAPE, 2, EDUCATIONAL,10,11
+History of Innovation, CASSETTE_TAPE, 4, EDUCATIONAL,1,11

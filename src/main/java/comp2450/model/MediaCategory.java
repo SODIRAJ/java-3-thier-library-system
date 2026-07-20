@@ -1,0 +1,6 @@
+package comp2450.model;
+
+public enum MediaCategory {
+    CHILDREN_BOOKS, SCIENCE_BOOKS, HISTORY_BOOKS, AUDIOBOOK, EDUCATIONAL, LANGUAGE, PODCAST
+
+}
