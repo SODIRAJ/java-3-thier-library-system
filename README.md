@@ -4,9 +4,15 @@ author: Sodiq Raji (rajis2@umanitoba.ca)
 date: Fall 2025
 ---
 # Overview
-Library is an implementation of a library for COMP 2450 in
-Fall 2025. It involves implementing possible activities that can 
+It involves implementing possible activities that can 
 be done in library.
+
+# Enterprise 3-Tier Library Management System
+
+A secure, scalable Java application leveraging a traditional 3-tier architecture (Presentation, Business Logic, and Data Access Layers) to manage corporate data assets.
+
+* **Defensive Tier Isolation:** Enforced strict boundaries between the Presentation layer and the Database layer. User inputs never interact directly with the backend json file without passing through the Business Logic layer.
+* **Principle of Least Privilege:** Configured database access controls ensuring the application backend only executes explicitly authorized CRUD operations.
 
 # Running
 
